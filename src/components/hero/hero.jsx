@@ -7,10 +7,10 @@ function Hero(){
       className="w-full h-96 bg-cover bg-center flex flex-col justify-center text-white text-left mt-5"
       style={{ backgroundImage: `url(${cover})` }}
     >
-      <h1 className="text-4xl font-bold drop-shadow-lg ml-5">
+      <h1 className="text-4xl font-bold drop-shadow-lg ml-5 text-red-500">
         ADDICLUB. 
       </h1>
-      <h1 className="text-4xl font-bold drop-shadow-lg ml-5">
+      <h1 className="text-4xl font-bold drop-shadow-lg ml-5 text-red-500">
         IS SHOWING OFF.
       </h1>
       <p className="text-lg mt-2 ml-5">
